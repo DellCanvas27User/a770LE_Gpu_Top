@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=a770le_gpu_top
+Exec=a770le_gpu_top
+Icon=org.gnome.Example
+Terminal=false
+Type=Application
+Categories=GTK;
+StartupNotify=true

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="a770le_gpu_top">
+	<schema id="org.gnome.Example" path="/org/gnome/Example/">
+	</schema>
+</schemalist>
